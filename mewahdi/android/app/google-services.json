@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "798942237555",
+    "project_id": "mewahadi-65249",
+    "storage_bucket": "mewahadi-65249.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798942237555:android:db78447a79f7dd00326b06",
+        "android_client_info": {
+          "package_name": "com.example.mewahdi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "798942237555-q4d4g8folg2dv0nilj9lr8iihcvkg5k3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.mewahdi",
+            "certificate_hash": "eb3d36ef7116dcb1b4ded5920e2550824c712c48"
+          }
+        },
+        {
+          "client_id": "798942237555-hc7cia73l6ki913ojldthghtv6i9pqpk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHaXXb9zwswLgnBb7-mw906J8jq0N3cj0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "798942237555-hc7cia73l6ki913ojldthghtv6i9pqpk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

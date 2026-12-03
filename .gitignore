@@ -1,0 +1,15 @@
+# Secrets, keys & local HTML scrapes
+**/serviceAccountKey.json
+serviceAccountKey.json
+.env
+**/.env
+*.html
+*_files/
+
+# Dependencies & build outputs
+node_modules/
+**/node_modules/
+.dart_tool/
+**/build/
+.firebase/
+*.log
